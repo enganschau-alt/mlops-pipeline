@@ -1,0 +1,11 @@
+{
+  "metrics": {
+    "inertia": 181.5227,
+    "silhouette_score": 0.3225,
+    "n_clusters": 5
+  },
+  "sample_prediction": {
+    "cluster": 4,
+    "distance_km": 7.648
+  }
+}
